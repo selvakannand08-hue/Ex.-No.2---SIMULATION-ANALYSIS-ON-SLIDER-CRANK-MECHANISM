@@ -8,7 +8,7 @@
 
 
 ## REQUIREMENTS:
-###   ●	Mech Analyzer software.
+###   ●	Virtual Labs software.
 ###   ●	Processor: Minimum 1.5 GHz
 ###   ●	RAM: Minimum 512 MB
 ###   ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
@@ -44,10 +44,14 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/188cba1a-fe54-4549-a6e5-3bb6b8d7b120)
 
 ## Output
+<img width="998" height="596" alt="Screenshot 2026-12-03 155903" src="https://github.com/user-attachments/assets/e9c9eea4-ad01-44c6-a671-1d94d6af00c5" />
+<img width="823" height="102" alt="Screenshot 2026-12-03 160007" src="https://github.com/user-attachments/assets/765dd7a6-27d3-4e10-9c26-6c6f64790d1a" />
+<img width="995" height="377" alt="Screenshot 2026-12-03 160033" src="https://github.com/user-attachments/assets/5c50d203-ba49-483c-ba81-06720fd5a7f2" />
 
 
-### Name:
-### Register Number: 
+
+### Name:SELVA KANNAN D
+### Register Number: 26018828
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
